@@ -2,6 +2,7 @@ __pycache__/
 *.py[cod]
 .DS_Store
 flask server/data/server.pid
+/FinanceDesk.app/
 student-workspace-container/.venv/
 student-workspace-container/.image-built
 message\ board/*

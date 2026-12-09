@@ -2,6 +2,12 @@
 
 以 Streamlit、Yahoo Finance 與 Plotly 製作的本機看盤工具，包含台股、美股、ETF、指數與匯率。
 
+## Mac 桌面看盤
+
+新增獨立原生桌面版，直接開啟工作區最外層的 `FinanceDesk.app`，不需要啟動 Python 或瀏覽器。預設貼在桌面，一般視窗可覆蓋；按圖釘可切換置頂。支援自選、分時走勢、定時更新、離線行情與選單列控制。原有網頁版啟動方式不變。
+
+建置與使用說明見 [desktop/README.md](desktop/README.md)。這是常駐桌面視窗，不是透過 macOS「編輯小工具」加入的 WidgetKit 元件。
+
 ## 安裝與啟動
 
 使用 Python 3.11 以上，建議使用專案自己的虛擬環境。請先進入此資料夾：
